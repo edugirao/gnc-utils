@@ -1,4 +1,4 @@
-PROGRAM ribbon
+PROGRAM mec_angle
 
 IMPLICIT none
 INTEGER:: i,n
@@ -35,6 +35,5 @@ WRITE(2,*)
 CLOSE(UNIT=1)
 CLOSE(UNIT=2)
 
-END PROGRAM ribbon
-
+END PROGRAM mec_angle
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
